@@ -1,0 +1,8 @@
+{application, iotserv,
+ [{description, "IoT Device Management Server"},
+  {vsn, "0.1.0"},
+  {registered, [iotserv]},
+  {applications, [kernel, stdlib]},
+  {mod, {iotserv_app, []}},
+  {env, []}
+ ]}.
